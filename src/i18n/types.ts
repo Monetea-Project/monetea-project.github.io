@@ -69,7 +69,7 @@ export interface LocaleDict {
       readonly title: string;
       readonly desc: string;
       readonly disclaimer?: string;
-      readonly icon: 'wallet' | 'bell' | 'lightbulb' | 'bar-chart' | 'file-spreadsheet' | 'book-open';
+      readonly icon: 'wallet' | 'bell' | 'lightbulb' | 'bar-chart' | 'file-spreadsheet' | 'book-open' | 'landmark' | 'target' | 'trending-up' | 'cloud';
       readonly tag: string;
     }>;
   };

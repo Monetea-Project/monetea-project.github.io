@@ -6,6 +6,10 @@ import {
   BarChart3,
   FileSpreadsheet,
   BookOpen,
+  Landmark,
+  Target,
+  TrendingUp,
+  Cloud,
 } from 'lucide-astro';
 import { id as defaultDict, type LocaleDict } from '../i18n/id';
 
@@ -42,6 +46,10 @@ const { dict = defaultDict } = Astro.props;
                 {feature.icon === 'bar-chart' && <BarChart3 class="h-5 w-5" aria-hidden="true" />}
                 {feature.icon === 'file-spreadsheet' && <FileSpreadsheet class="h-5 w-5" aria-hidden="true" />}
                 {feature.icon === 'book-open' && <BookOpen class="h-5 w-5" aria-hidden="true" />}
+                {feature.icon === 'landmark' && <Landmark class="h-5 w-5" aria-hidden="true" />}
+                {feature.icon === 'target' && <Target class="h-5 w-5" aria-hidden="true" />}
+                {feature.icon === 'trending-up' && <TrendingUp class="h-5 w-5" aria-hidden="true" />}
+                {feature.icon === 'cloud' && <Cloud class="h-5 w-5" aria-hidden="true" />}
               </div>
               <span class="rounded-full border border-subtle bg-surface px-2.5 py-0.5 text-[11px] font-medium text-ink-secondary">
                 {feature.tag}

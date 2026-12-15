@@ -1,0 +1,62 @@
+---
+import { Globe, Smartphone, Apple } from 'lucide-astro';
+import { id as defaultDict, type LocaleDict } from '../i18n/id';
+import { siteConfig } from '../config/site';
+
+interface Props {
+  dict?: LocaleDict;
+  center?: boolean;
+  idPrefix?: string;
+}
+
+const { dict = defaultDict, center = false, idPrefix = 'platform' } = Astro.props;
+const p = dict.platforms;
+const hasWebUrl = Boolean(siteConfig.webAppUrl);
+const soonChip =
+  'inline-flex items-center gap-2 rounded-lg border border-dashed border-subtle bg-panel/60 px-3.5 py-2 text-xs font-medium text-ink-muted cursor-not-allowed select-none';
+---
+
+<div class:list={['space-y-2', center && 'text-center']}>
+  <div class:list={['flex flex-wrap items-center gap-2', center && 'justify-center']}>
+    {hasWebUrl ? (
+      <a href={siteConfig.webAppUrl} target="_blank" rel="noopener" class="kb-btn-secondary text-sm">
+        <Globe class="h-4 w-4" aria-hidden="true" />
+        {p.webLabel}
+      </a>
+    ) : (
+      <button type="button" data-web-pending-btn={idPrefix} class="kb-btn-secondary text-sm">
+        <Globe class="h-4 w-4" aria-hidden="true" />
+        {p.webLabel}
+      </button>
+    )}
+
+    <span class={soonChip} aria-disabled="true" title={p.soon}>
+      <Smartphone class="h-4 w-4" aria-hidden="true" />
+      Android
+      <span class="rounded-full bg-surface px-2 py-0.5 text-[10px] font-semibold text-accent-link">{p.soon}</span>
+    </span>
+    <span class={soonChip} aria-disabled="true" title={p.soon}>
+      <Apple class="h-4 w-4" aria-hidden="true" />
+      iOS
+      <span class="rounded-full bg-surface px-2 py-0.5 text-[10px] font-semibold text-accent-link">{p.soon}</span>
+    </span>
+  </div>
+  {hasWebUrl ? (
+    <p class="max-w-xl text-xs text-ink-muted">{p.webNote}</p>
+  ) : (
+    <p data-web-pending-note={idPrefix} class="hidden text-xs text-accent-link" role="status">{p.webPending}</p>
+  )}
+</div>
+
+<script is:inline>
+  (() => {
+    if (window.__moneteaWebPendingBound) return;
+    window.__moneteaWebPendingBound = true;
+    document.addEventListener('click', (e) => {
+      const btn = e.target instanceof Element ? e.target.closest('[data-web-pending-btn]') : null;
+      if (!btn) return;
+      const key = btn.getAttribute('data-web-pending-btn');
+      document.querySelector('[data-web-pending-note="' + key + '"]')?.classList.remove('hidden');
+    });
+  })();
+</script>

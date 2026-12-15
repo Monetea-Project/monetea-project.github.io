@@ -5,15 +5,17 @@ const V = `v${siteConfig.version}`;
 export const id = {
   lang: 'id',
   meta: {
-    title: 'Kasbook — Aplikasi Keuangan Pribadi Lokal, Privat & Gratis',
+    title: 'Monetea — Aplikasi Keuangan Pribadi Lokal, Privat & Gratis',
     description:
       'Atur anggaran harian, pantau tagihan & cicilan, dan cek sisa aman dibelanjakan tanpa drama akhir bulan. Data tersimpan lokal di perangkatmu, tanpa akun wajib & tanpa iklan.',
-    ogTitle: 'Kasbook — Uangmu Rapi, Tanpa Drama Akhir Bulan',
+    ogTitle: 'Monetea — Meniti keuangan, selangkah demi selangkah',
     ogDescription:
       `Aplikasi keuangan pribadi dengan data tersimpan lokal di perangkat. Tersedia untuk Windows ${V}, versi Android gratis segera hadir.`,
   },
   brand: {
-    name: 'Kasbook',
+    name: 'Monetea',
+    pronunciation: 'Meniti',
+    tagline: 'Meniti keuangan, selangkah demi selangkah.',
     version: V,
   },
   nav: {
@@ -33,7 +35,7 @@ export const id = {
     badge: `Versi Android sedang disiapkan · Windows ${V} sudah tersedia`,
     headline: 'Uangmu rapi, tanpa drama akhir bulan.',
     subheadline:
-      'Catat pemasukan, pantau cicilan & tagihan rutin, dan cek sisa aman belanja harianmu. Semua tersimpan lokal di perangkatmu—gratis, tanpa iklan, tanpa akun wajib.',
+      'Catat pemasukan, pantau cicilan & tagihan rutin, dan cek sisa aman belanja harianmu. Semua tersimpan lokal di perangkatmu. Gratis, tanpa iklan, tanpa akun wajib.',
     waitlistMicrocopy:
       'Kami hanya mengirim 1–2 email saat versi Android siap diuji atau dirilis. Tanpa spam.',
     windowsCtaDesktop: `Download untuk Windows (${V})`,
@@ -43,12 +45,18 @@ export const id = {
       `Tautan unduhan Windows ${V} akan segera tersedia.`,
     windowsInstallNote:
       'Jika muncul “Windows melindungi PC Anda”, klik Info selengkapnya lalu Tetap jalankan.',
-    frameTitle: 'Kasbook — Dasbor · Desember 2026',
+    frameTitle: 'Monetea — Dasbor · Desember 2026',
     screenshotAlt:
-      'Tampilan dasbor Kasbook desktop yang menampilkan kalender Desember 2026, grafik saldo, widget pasar, dan panel Saran Untukmu',
+      'Tampilan dasbor Monetea desktop yang menampilkan kalender Desember 2026, grafik saldo, widget pasar, dan panel Saran Untukmu',
     androidBadgeTitle: 'Versi Android',
     androidBadgeStatus: 'Segera Hadir · Gratis',
     androidBadgeHint: 'Mockup Android belum tersedia',
+  },
+  platforms: {
+    webLabel: 'Buka versi web',
+    soon: 'Segera',
+    webNote: 'Jalan di browser Chrome atau Edge. Datamu tetap disimpan di folder vault pilihanmu.',
+    webPending: 'Tautan versi web akan segera tersedia.',
   },
   waitlist: {
     emailLabel: 'Alamat email untuk waitlist Android',
@@ -59,14 +67,14 @@ export const id = {
     previewSuccess:
       'Email valid! (Mode pratinjau: endpoint waitlist akan dihubungkan di Tahap 5).',
     liveSuccess:
-      'Berhasil terdaftar! Kami akan mengabari kamu saat Kasbook Android siap diuji.',
+      'Berhasil terdaftar! Kami akan mengabari kamu saat Monetea Android siap diuji.',
     errorGeneric:
       'Gagal mengirim saat ini. Coba beberapa saat lagi.',
   },
   trustStrip: [
     {
       title: 'Tersimpan Lokal',
-      desc: 'Data tidak dikirim ke server',
+      desc: 'Data keuangan tidak dikirim ke server kami',
       icon: 'hard-drive',
     },
     {
@@ -91,7 +99,7 @@ export const id = {
     subtitle:
       'Saat saldo tercampur dengan jatah kos, tagihan, dan cicilan, wajar kalau akhir bulan terasa mepet.',
     problemLabel: 'Masalah umum',
-    solutionLabel: 'Cara Kasbook membantu',
+    solutionLabel: 'Cara Monetea membantu',
     items: [
       {
         problem:
@@ -120,7 +128,7 @@ export const id = {
     eyebrow: `Fitur yang sudah berjalan di ${V}`,
     title: 'Lengkap untuk merapikan uang, tetap ringan dibaca.',
     subtitle:
-      `Semua fitur di bawah ini sudah tersedia di aplikasi desktop Windows ${V}—bukan sekadar janji di atas kertas.`,
+      `Semua fitur di bawah ini sudah tersedia di aplikasi desktop Windows ${V}, bukan sekadar janji di atas kertas.`,
     items: [
       {
         title: 'Sisa Aman Dibelanjakan & Arus Kas',
@@ -136,7 +144,7 @@ export const id = {
       },
       {
         title: 'Panel "Saran untukmu"',
-        desc: 'Tips otomatis yang dihitung dari angka keuanganmu sendiri—misalnya saat tagihan jatuh tempo hari ini atau kategori belanja belum dianggarkan.',
+        desc: 'Tips otomatis yang dihitung dari angka keuanganmu sendiri, misalnya saat tagihan jatuh tempo hari ini atau kategori belanja belum dianggarkan.',
         icon: 'lightbulb',
         tag: 'Otomatis & Lokal',
       },
@@ -148,16 +156,41 @@ export const id = {
       },
       {
         title: 'Widget Pasar & Ekspor XLSX/PDF',
-        desc: 'Pantau kurs USD/SGD/EUR→IDR, emas & perak/gram, BTC/ETH, IHSG, dan BI-Rate dalam satu panel, serta ekspor laporan rapi ke XLSX dan PDF.',
+        desc: 'Pantau kurs USD/SGD/EUR→IDR, emas & perak/gram, BTC/ETH, IHSG, dan BI-Rate dalam satu panel, serta ekspor laporan ke XLSX dan PDF bergaya laporan formal (daftar isi, tabel bernomor, buku besar per pos).',
         disclaimer: 'Widget pasar hanya sebagai informasi referensi, bukan rekomendasi investasi.',
         icon: 'file-spreadsheet',
         tag: 'Referensi & Ekspor',
       },
       {
         title: 'Halaman Belajar & Personalisasi',
-        desc: 'Dilengkapi Panduan Kasbook, Glosarium istilah keuangan, dan tutorial singkat. Tersedia dalam 5 bahasa, mode gelap/terang, serta 6 warna aksen.',
+        desc: 'Dilengkapi Panduan Monetea, Glosarium istilah keuangan, dan tutorial singkat. Tersedia dalam 5 bahasa, mode gelap/terang, serta 6 warna aksen.',
         icon: 'book-open',
         tag: 'Edukasi',
+      },
+      {
+        title: 'Sistem Kekayaan & Jurnal Umum',
+        desc: 'Aset, Kewajiban, dan Ekuitas dalam satu tempat: kekayaan bersih terhitung otomatis, lengkap dengan buku besar per pos dan komposisi aset dalam diagram donat.',
+        icon: 'landmark',
+        tag: 'Kekayaan',
+      },
+      {
+        title: 'Tujuan Keuangan & Rencana Pelunasan',
+        desc: 'Urutkan tujuan tabunganmu dan lihat kapan tercapai, atau susun jadwal pelunasan utang sendiri. Tenggat otomatis menjadi tagihan di Arus Kas.',
+        icon: 'target',
+        tag: 'Perencanaan',
+      },
+      {
+        title: 'Investasi (Beta) & Pantau Pasar',
+        desc: 'Lihat nilai, modal, untung/rugi, dan alokasi portofolio dari Aset Investasimu, plus pantau harga saham, obligasi, pasar uang, komoditas, dan kripto dengan grafik tren hingga 10 tahun.',
+        disclaimer: 'Data pasar hanya sebagai informasi referensi, bukan rekomendasi investasi.',
+        icon: 'trending-up',
+        tag: 'Beta',
+      },
+      {
+        title: 'Backup Google Drive & Versi Web',
+        desc: 'Cadangkan vault ke Google Drive-mu sendiri (opsional, otomatis harian), atau buka Monetea langsung di browser dengan format vault yang sama seperti versi desktop.',
+        icon: 'cloud',
+        tag: 'Opsional',
       },
     ],
   },
@@ -170,22 +203,22 @@ export const id = {
         label: 'Dasbor & Saran untukmu',
         caption:
           'Kalender harian, grafik saldo, tren bulanan, widget pasar (referensi), dan kartu Saran untukmu dalam satu layar terstruktur.',
-        frameTitle: 'Kasbook — Dasbor · Desember 2026',
-        alt: `Tangkapan layar dasbor Kasbook ${V} menampilkan kalender Desember 2026, grafik candlestick, tren pemasukan dan pengeluaran, widget pasar, serta panel Saran Untukmu`,
+        frameTitle: 'Monetea — Dasbor · Desember 2026',
+        alt: `Tangkapan layar dasbor Monetea ${V} menampilkan kalender Desember 2026, grafik candlestick, tren pemasukan dan pengeluaran, widget pasar, serta panel Saran Untukmu`,
       },
       {
         id: 'learn',
         label: 'Halaman Belajar',
         caption:
           'Panduan alur uang, Glosarium istilah (dari Saldo Awal sampai Candlestick), dan tutorial singkat berdurasi 3–4 menit.',
-        frameTitle: 'Kasbook — Belajar · Panduan & Glosarium',
-        alt: 'Tangkapan layar halaman Belajar Kasbook yang menampilkan Panduan Kasbook, Glosarium istilah, dan tutorial singkat',
+        frameTitle: 'Monetea — Belajar · Panduan & Glosarium',
+        alt: 'Tangkapan layar halaman Belajar Monetea yang menampilkan Panduan Monetea, Glosarium istilah, dan tutorial singkat',
       },
     ],
     androidSlot: {
-      badge: 'TODO: Ganti dengan screenshot Android',
+      badge: 'Mockup menyusul',
       title: 'Pratinjau Versi Android (Segera Hadir)',
-      desc: 'Mockup HP belum dipasang. Area ini disiapkan untuk tampilan mobile Android setelah build perdana siap.',
+      desc: 'Tampilan Android akan dipasang di sini setelah build perdananya siap.',
       previewRows: [
         { label: 'Sisa Aman / Hari', value: 'Contoh tampilan' },
         { label: 'Tagihan Terdekat', value: 'Pengingat lokal' },
@@ -194,9 +227,9 @@ export const id = {
     },
   },
   privacy: {
-    eyebrow: 'Prinsip privasi Kasbook',
+    eyebrow: 'Prinsip privasi Monetea',
     title: 'Datamu tetap di perangkatmu.',
-    lead: 'Kami merancang Kasbook tanpa ketergantungan server. Catatan pemasukan, saldo rekening, sampai cicilanmu tidak pernah diunggah ke cloud kami.',
+    lead: 'Kami merancang Monetea tanpa ketergantungan server. Catatan pemasukan, saldo rekening, sampai cicilanmu tidak pernah diunggah ke cloud kami.',
     points: [
       {
         title: 'Tidak ada akun wajib',
@@ -212,13 +245,13 @@ export const id = {
       },
     ],
     diagram: {
-      title: 'Alur data di Kasbook',
+      title: 'Alur data di Monetea',
       steps: [
         { label: 'Perangkatmu', sub: 'Windows / Android (segera)', status: 'Aktif' },
         { label: 'Penyimpanan Lokal', sub: 'Database di perangkat sendiri', status: 'Privat' },
         { label: 'Server Pihak Ketiga', sub: 'Tidak ada pengiriman data transaksi', status: 'Diblokir' },
       ],
-      note: 'Kecuali kamu nanti memilih fitur backup/sinkron opsional yang masih dalam roadmap.',
+      note: 'Kecuali kamu sendiri mengaktifkan backup opsional ke Google Drive-mu. Berkasnya masuk ke akun Google milikmu, bukan ke server kami.',
     },
   },
   howItWorks: {
@@ -248,11 +281,11 @@ export const id = {
     eyebrow: 'Peta jalan produk',
     title: 'Sedang kami siapkan berikutnya.',
     subtitle:
-      `Kasbook saat ini aktif di Windows ${V}. Fitur di bawah ini adalah rencana pengembangan ke depan dan belum tersedia di versi sekarang.`,
+      `Monetea saat ini aktif di Windows ${V}. Fitur di bawah ini adalah rencana pengembangan ke depan dan belum tersedia di versi sekarang.`,
     items: [
       {
         badge: 'Roadmap · Fokus Utama',
-        status: 'Segera hadir — waitlist dibuka',
+        status: 'Segera hadir, waitlist dibuka',
         title: 'Aplikasi Android (Gratis)',
         desc: 'Pencatatan harian, pengingat tagihan jatuh tempo, dan info Sisa Aman Dibelanjakan langsung di HP Android. Tetap lokal, tanpa iklan, dan fitur inti gratis.',
         highlight: true,
@@ -260,8 +293,8 @@ export const id = {
       {
         badge: 'Roadmap · Opsional',
         status: 'Dalam rencana',
-        title: 'Backup & Sinkronisasi Lintas Perangkat',
-        desc: 'Langganan opsional bagi pengguna yang menginginkan cadangan otomatis atau sinkronisasi antara Windows dan Android.',
+        title: 'Sinkronisasi Lintas Perangkat',
+        desc: 'Opsi bagi pengguna yang ingin data tersinkron antara Windows, web, dan Android. Backup .zip dan backup Google Drive opsional sudah tersedia sekarang.',
         highlight: false,
       },
       {
@@ -278,12 +311,16 @@ export const id = {
     title: 'Hal yang sering ditanyakan sebelum mulai.',
     items: [
       {
-        q: 'Apakah Kasbook benar-benar gratis?',
-        a: 'Ya. Seluruh fitur inti pencatatan, anggaran Arus Kas, pengingat tagihan & cicilan, dasbor, ekspor XLSX/PDF, dan halaman Belajar gratis. Nantinya akan ada langganan opsional untuk fitur tambahan seperti backup/sinkronisasi lintas perangkat dan konten edukasi lanjutan, sementara fitur inti tetap gratis.',
+        q: 'Kenapa Kasbook ganti nama jadi Monetea?',
+        a: 'Nama Kasbook terlalu mirip produk lain. Monetea dibaca “Meniti”: meniti keuangan selangkah demi selangkah, dengan suasana santai seperti ngeteh (Money + Tea). Aplikasinya sama, dan data di vault lamamu tetap aman serta bisa dibuka seperti biasa.',
+      },
+      {
+        q: 'Apakah Monetea benar-benar gratis?',
+        a: 'Ya. Seluruh fitur inti pencatatan, anggaran Arus Kas, pengingat tagihan & cicilan, Sistem Kekayaan, Tujuan Keuangan, dasbor, ekspor XLSX/PDF, dan halaman Belajar gratis. Nantinya mungkin ada langganan opsional untuk fitur tambahan seperti sinkronisasi lintas perangkat dan konten edukasi lanjutan, sementara fitur inti tetap gratis.',
       },
       {
         q: 'Apakah data keuangan saya aman? Di mana data disimpan?',
-        a: 'Semua catatan keuanganmu disimpan secara lokal di perangkatmu sendiri, tidak dikirim atau disimpan di server kami. Kamu tidak perlu membuat akun atau menghubungkan rekening bank untuk memakai Kasbook.',
+        a: 'Semua catatan keuanganmu disimpan secara lokal di perangkatmu sendiri, tidak dikirim atau disimpan di server kami. Kamu tidak perlu membuat akun atau menghubungkan rekening bank untuk memakai Monetea. Satu-satunya yang diambil dari internet adalah harga publik untuk Pantau Pasar dan Widget Pasar. Catatan keuanganmu tidak ikut dikirim.',
       },
       {
         q: 'Kapan versi Android rilis?',
@@ -291,15 +328,15 @@ export const id = {
       },
       {
         q: 'Apakah ada iklan atau promosi pinjaman di dalam aplikasi?',
-        a: 'Tidak ada. Kasbook bebas iklan, bebas pop-up promosi produk keuangan, dan tidak pernah menjual atau memprofilkan data transaksimu.',
+        a: 'Tidak ada. Monetea bebas iklan, bebas pop-up promosi produk keuangan, dan tidak pernah menjual atau memprofilkan data transaksimu.',
       },
       {
-        q: 'Apakah Widget Pasar di Kasbook memberi rekomendasi investasi?',
-        a: 'Tidak. Widget Pasar (kurs USD/SGD/EUR→IDR, emas & perak/gram, BTC/ETH, IHSG, BI-Rate) hanya menampilkan informasi referensi harian, bukan saran atau rekomendasi investasi.',
+        q: 'Apakah Widget Pasar dan Pantau Pasar memberi rekomendasi investasi?',
+        a: 'Tidak. Widget Pasar dan Pantau Pasar (kurs, emas, saham, obligasi, kripto, dan lainnya) hanya menampilkan informasi referensi, bukan saran atau rekomendasi investasi. Tab Investasi masih berstatus beta.',
       },
       {
         q: 'Bagaimana cara mencadangkan data sebelum fitur sinkronisasi tersedia?',
-        a: `Di aplikasi desktop Windows ${V}, kamu bisa mengekspor data dan laporanmu kapan saja ke format XLSX atau PDF, serta membuat salinan file data lokal di komputermu.`,
+        a: `Di Monetea ${V}, kamu bisa mengekspor laporan ke XLSX atau PDF, membuat backup .zip dari vault, atau mengaktifkan backup otomatis harian ke Google Drive-mu sendiri (opsional, 14 salinan terakhir disimpan di folder “Monetea Backup”). Tanpa mengaktifkannya, semua data tetap hanya di komputermu.`,
       },
     ],
   },
@@ -319,23 +356,23 @@ export const id = {
     creditsLinkLabel: 'Kredit & Lisensi',
     madeByPrefix: 'Dibuat oleh',
     disclaimer:
-      'Catatan: Widget Pasar di dalam aplikasi hanya menyajikan informasi referensi, bukan saran atau rekomendasi investasi.',
+      'Catatan: Widget Pasar dan Pantau Pasar di dalam aplikasi hanya menyajikan informasi referensi, bukan saran atau rekomendasi investasi. Tab Investasi masih beta.',
   },
   privacyPage: {
-    title: 'Kebijakan Privasi Website & Waitlist — Kasbook',
+    title: 'Kebijakan Privasi Website & Waitlist — Monetea',
     description:
-      'Penjelasan sederhana mengenai cara kerja data lokal di aplikasi Kasbook dan pengelolaan alamat email pada waitlist Android.',
+      'Penjelasan sederhana mengenai cara kerja data lokal di aplikasi Monetea dan pengelolaan alamat email pada waitlist Android.',
     backLabel: 'Kembali ke beranda',
     heading: 'Kebijakan Privasi Website & Waitlist',
     updated: 'Diperbarui: Desember 2026',
     sections: [
       {
-        title: '1. Data di dalam aplikasi Kasbook',
-        body: `Aplikasi desktop Kasbook (${V}) menyimpan seluruh catatan keuangan, buku kas, anggaran, tagihan, dan pengaturanmu secara lokal di perangkatmu sendiri. Kami tidak mengunggah, membaca, atau menyimpan database keuanganmu di server kami.`,
+        title: '1. Data di dalam aplikasi Monetea',
+        body: `Aplikasi desktop Monetea (${V}) menyimpan seluruh catatan keuangan, buku kas, anggaran, tagihan, dan pengaturanmu secara lokal di perangkatmu sendiri. Kami tidak mengunggah, membaca, atau menyimpan database keuanganmu di server kami. Dua hal bisa melibatkan internet: Pantau Pasar dan Widget Pasar mengambil harga publik (tanpa mengirim catatanmu), dan backup Google Drive yang opsional menyimpan salinan ke akun Google milikmu sendiri, bukan ke server kami.`,
       },
       {
         title: '2. Email yang kamu daftarkan di waitlist Android',
-        body: 'Saat kamu mengisi formulir waitlist di halaman ini, kami hanya mengumpulkan alamat email yang kamu masukkan secara sukarela. Email tersebut hanya digunakan untuk mengirimkan pemberitahuan terkait uji coba atau rilis versi Android Kasbook—tidak dibagikan ke pihak ketiga dan tidak dipakai untuk pemasaran produk lain.',
+        body: 'Saat kamu mengisi formulir waitlist di halaman ini, kami hanya mengumpulkan alamat email yang kamu masukkan secara sukarela. Email tersebut hanya digunakan untuk mengirimkan pemberitahuan terkait uji coba atau rilis versi Android Monetea. Email tidak dibagikan ke pihak ketiga dan tidak dipakai untuk pemasaran produk lain.',
       },
       {
         title: '3. Analitik kunjungan website tanpa pelacak invasif',
@@ -348,11 +385,11 @@ export const id = {
     ],
   },
   creditsPage: {
-    title: 'Kredit & Lisensi — Kasbook',
-    description: 'Siapa yang membuat Kasbook dan daftar aset sumber terbuka yang dipakai di website ini.',
+    title: 'Kredit & Lisensi — Monetea',
+    description: 'Siapa yang membuat Monetea dan daftar aset sumber terbuka yang dipakai di website ini.',
     heading: 'Kredit & Lisensi',
     makerTitle: 'Pembuat',
-    makerBody: 'Kasbook, baik aplikasinya maupun website ini, dirancang dan dikembangkan oleh',
+    makerBody: 'Monetea, baik aplikasinya maupun website ini, dirancang dan dikembangkan oleh',
     assetsTitle: 'Aset sumber terbuka',
     assetsIntro: 'Website ini memakai karya sumber terbuka berikut. Terima kasih kepada para pembuatnya.',
     assets: [
@@ -362,7 +399,7 @@ export const id = {
       { name: 'Astro', role: 'Framework website', author: 'The Astro Technology Company', license: 'MIT License', href: 'https://astro.build' },
       { name: 'Tailwind CSS', role: 'Styling', author: 'Tailwind Labs', license: 'MIT License', href: 'https://tailwindcss.com' },
     ],
-    screenshotNote: 'Seluruh tangkapan layar di halaman ini berasal dari aplikasi Kasbook sendiri.',
+    screenshotNote: 'Seluruh tangkapan layar di halaman ini berasal dari aplikasi Monetea sendiri.',
   },
 } as const;
 

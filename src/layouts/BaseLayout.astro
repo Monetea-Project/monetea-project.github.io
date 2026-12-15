@@ -21,7 +21,7 @@ const {
   lang = defaultDict.lang,
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://kasbook.app');
+const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://monetea.github.io');
 ---
 
 <!doctype html>
@@ -33,7 +33,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://kasbook.
     <meta name="description" content={description} />
     <meta
       name="keywords"
-      content="aplikasi keuangan pribadi, catat pengeluaran, aplikasi anggaran, pengingat tagihan, keuangan anak kos, kasbook"
+      content="aplikasi keuangan pribadi, catat pengeluaran, aplikasi anggaran, pengingat tagihan, keuangan anak kos, monetea, meniti"
     />
     <link rel="canonical" href={canonicalURL} />
 
@@ -61,7 +61,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://kasbook.
     <script is:inline>
       (() => {
         try {
-          const saved = localStorage.getItem('kasbook-theme');
+          const saved = localStorage.getItem('monetea-theme');
           const theme = saved === 'light' ? 'light' : 'dark';
           if (theme === 'light') {
             document.documentElement.setAttribute('data-theme', 'light');
@@ -100,7 +100,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://kasbook.
             document.documentElement.classList.add('dark');
           }
           try {
-            localStorage.setItem('kasbook-theme', next);
+            localStorage.setItem('monetea-theme', next);
           } catch {}
           updateThemeColor(next);
           document.querySelectorAll('[data-theme-toggle]').forEach((el) => {

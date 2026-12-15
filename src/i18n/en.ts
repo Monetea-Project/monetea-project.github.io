@@ -6,15 +6,17 @@ const V = `v${siteConfig.version}`;
 export const en = {
   lang: 'en',
   meta: {
-    title: 'Kasbook — Private, Local-First Personal Finance App',
+    title: 'Monetea — Private, Local-First Personal Finance App',
     description:
       'Manage daily budgets, track bills & installments, and check your safe daily spending limit. Stored locally on your device—no mandatory account, no ads, free core features.',
-    ogTitle: 'Kasbook — Calm, Local-First Personal Finance',
+    ogTitle: 'Monetea — Money + Tea. Your finances, one calm step at a time.',
     ogDescription:
       `Available on Windows ${V}. Free Android version coming soon—join the waitlist.`,
   },
   brand: {
-    name: 'Kasbook',
+    name: 'Monetea',
+    pronunciation: 'Meniti',
+    tagline: 'Money + Tea. Your finances, one calm step at a time.',
     version: V,
   },
   nav: {

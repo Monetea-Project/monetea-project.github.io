@@ -1,6 +1,7 @@
 ---
 import { Download } from 'lucide-astro';
 import WaitlistForm from './WaitlistForm.astro';
+import PlatformLinks from './PlatformLinks.astro';
 import { id as defaultDict, type LocaleDict } from '../i18n/id';
 import { siteConfig } from '../config/site';
 
@@ -52,6 +53,8 @@ const hasWindowsUrl = Boolean(siteConfig.windowsDownloadUrl);
           </div>
         )}
       </div>
+
+      <PlatformLinks dict={dict} center idPrefix="closing" />
 
       <p class="text-xs text-ink-muted">
         {dict.closingCta.note}

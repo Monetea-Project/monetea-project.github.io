@@ -1,6 +1,22 @@
-# Status Landing Page Kasbook
+# Status Landing Page Monetea (dulu Kasbook)
 
-Terakhir diperbarui: 3 Desember 2026, dini hari.
+Terakhir diperbarui: 15 Desember 2026 (disesuaikan dengan aplikasi v2.4.0).
+
+## Rebranding ke Monetea
+Rencana lengkap ada di `Finance-App/docs/REBRANDING.md`. Di repo ini, kode dan teks **sudah diganti** ke Monetea (nama, logo, favicon, meta, FAQ "Kenapa Kasbook ganti nama", `SITE_URL`, link download). Palet warna tetap karena aksen kuning sama dengan logo baru.
+- [x] Teks `id.ts` disesuaikan dengan aplikasi v2.4.0 (brief: `landing-handoff/BRIEF.md`): kartu fitur Kekayaan, Tujuan & Pelunasan, Investasi (beta) & Pantau Pasar, Backup Drive & versi web; FAQ, privasi (catatan Drive opsional dan harga pasar dari internet), roadmap, footer. `version` di `site.ts` = 2.4.0.
+- [ ] **Screenshot belum ada.** `landing-handoff/screenshots/` masih kosong. Setelah diisi: ganti `tips.jpg`/`learn.jpg`, tambah tab showcase (Kekayaan, Investasi, Pantau Pasar). `ProductShowcase.astro` masih memuat 2 tab tetap, jadi perlu diubah jadi berbasis data.
+- [x] Tombol platform (`PlatformLinks.astro`, di Hero dan CTA penutup): "Buka versi web" plus Android dan iOS berstatus Segera.
+- [x] Alamat versi web: https://monetea-project.github.io/monetea-web-app/ (bawaan `webAppUrl` di `site.ts`, bisa ditimpa `PUBLIC_WEB_APP_URL`).
+- [ ] Buat org GitHub `monetea`, lalu pindahkan repo (website **terakhir**). Sampai itu selesai, alamat di bawah ini masih Kasbook.
+- [ ] Publish Release `monetea/releases` dengan `Monetea-Setup.exe` **dan** `Kasbook-Setup.exe` (berkas sama). Setelah itu naikkan `version` di `site.ts` ke 2.1.0.
+- [ ] Ambil ulang screenshot `src/assets/tips.jpg` dan `learn.jpg` dari aplikasi Monetea.
+- [ ] Ganti nama folder lokal ke `monetea-web` (opsional).
+
+## Sinkron ke aplikasi v2.4.0 (15 Des 2026)
+- `version` di `site.ts` = 2.4.0. Kartu fitur baru: Sistem Kekayaan & Jurnal Umum, Tujuan & Rencana Pelunasan, Investasi (Beta) & Pantau Pasar, Backup Google Drive & Versi Web.
+- FAQ (backup, widget pasar, gratis) dan catatan alur data di bagian Privasi disesuaikan: backup Google Drive bersifat opsional dan masuk ke akun Google pengguna.
+- Belum: screenshot `tips.jpg`/`learn.jpg` masih dari Kasbook; Release `Monetea-Setup.exe` v2.4.0 harus diunggah agar tombol download memberi versi yang sama; URL versi web belum dicantumkan di situs.
 
 ## Ringkasan
 - **Website sudah online:** https://kasbook.github.io/

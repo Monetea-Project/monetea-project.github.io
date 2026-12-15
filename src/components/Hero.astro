@@ -3,6 +3,7 @@ import { Picture } from 'astro:assets';
 import { Download, Smartphone, Lock } from 'lucide-astro';
 import tipsScreenshot from '../assets/tips.jpg';
 import WaitlistForm from './WaitlistForm.astro';
+import PlatformLinks from './PlatformLinks.astro';
 import { id as defaultDict, type LocaleDict } from '../i18n/id';
 import { siteConfig } from '../config/site';
 
@@ -92,6 +93,9 @@ const hasWindowsUrl = Boolean(siteConfig.windowsDownloadUrl);
             </p>
           </>
         )}
+        <div class="pt-3">
+          <PlatformLinks dict={dict} idPrefix="hero" />
+        </div>
       </div>
     </div>
 
