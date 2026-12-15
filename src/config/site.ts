@@ -5,7 +5,7 @@ export const siteConfig = {
   // nama berkasnya tetap Monetea-Setup.exe. Variabel Actions PUBLIC_WINDOWS_DOWNLOAD_URL (bila diisi) menimpanya.
   windowsDownloadUrl:
     (import.meta.env.PUBLIC_WINDOWS_DOWNLOAD_URL as string | undefined) ||
-    'https://github.com/monetea/releases/releases/latest/download/Monetea-Setup.exe',
+    'https://github.com/Monetea-Project/releases/releases/latest/download/Monetea-Setup.exe',
   // Alamat versi web aplikasi (kosongkan lewat env bila perlu; tanpa alamat, tombol menampilkan pesan segera tersedia).
   webAppUrl: (import.meta.env.PUBLIC_WEB_APP_URL as string | undefined) || 'https://monetea-project.github.io/monetea-web-app/',
   // TODO: Isi endpoint waitlist (Google Apps Script / Supabase / Cloudflare D1)
