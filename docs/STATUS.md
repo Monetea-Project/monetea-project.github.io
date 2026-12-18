@@ -1,10 +1,10 @@
 # Status Landing Page Monetea (dulu Kasbook)
 
-Terakhir diperbarui: 15 Desember 2026 (disesuaikan dengan aplikasi v2.4.0).
+Terakhir diperbarui: 18 Desember 2026 (disesuaikan dengan aplikasi v2.5.0).
 
 ## Rebranding ke Monetea
 Rencana lengkap ada di `Finance-App/docs/REBRANDING.md`. Di repo ini, kode dan teks **sudah diganti** ke Monetea (nama, logo, favicon, meta, FAQ "Kenapa Kasbook ganti nama", `SITE_URL`, link download). Palet warna tetap karena aksen kuning sama dengan logo baru.
-- [x] Teks `id.ts` disesuaikan dengan aplikasi v2.4.0 (brief: `landing-handoff/BRIEF.md`): kartu fitur Kekayaan, Tujuan & Pelunasan, Investasi (beta) & Pantau Pasar, Backup Drive & versi web; FAQ, privasi (catatan Drive opsional dan harga pasar dari internet), roadmap, footer. `version` di `site.ts` = 2.4.0.
+- [x] Teks `id.ts` disesuaikan dengan aplikasi v2.5.0 (brief: `landing-handoff/BRIEF.md`): kartu fitur Kekayaan, Tujuan & Pelunasan, Investasi (beta) & Pantau Pasar, Backup Drive & versi web; FAQ, privasi (catatan Drive opsional dan harga pasar dari internet), roadmap, footer. `version` di `site.ts` = 2.5.0.
 - [ ] **Screenshot belum ada.** `landing-handoff/screenshots/` masih kosong. Setelah diisi: ganti `tips.jpg`/`learn.jpg`, tambah tab showcase (Kekayaan, Investasi, Pantau Pasar). `ProductShowcase.astro` masih memuat 2 tab tetap, jadi perlu diubah jadi berbasis data.
 - [x] Tombol platform (`PlatformLinks.astro`, di Hero dan CTA penutup): "Buka versi web" plus Android dan iOS berstatus Segera.
 - [x] Alamat versi web: https://monetea-project.github.io/monetea-web-app/ (bawaan `webAppUrl` di `site.ts`, bisa ditimpa `PUBLIC_WEB_APP_URL`).
@@ -13,10 +13,10 @@ Rencana lengkap ada di `Finance-App/docs/REBRANDING.md`. Di repo ini, kode dan t
 - [ ] Ambil ulang screenshot `src/assets/tips.jpg` dan `learn.jpg` dari aplikasi Monetea.
 - [ ] Ganti nama folder lokal ke `monetea-web` (opsional).
 
-## Sinkron ke aplikasi v2.4.0 (15 Des 2026)
-- `version` di `site.ts` = 2.4.0. Kartu fitur baru: Sistem Kekayaan & Jurnal Umum, Tujuan & Rencana Pelunasan, Investasi (Beta) & Pantau Pasar, Backup Google Drive & Versi Web.
+## Sinkron ke aplikasi v2.5.0 (15 Des 2026)
+- `version` di `site.ts` = 2.5.0. Kartu fitur baru: Sistem Kekayaan & Jurnal Umum, Tujuan & Rencana Pelunasan, Investasi (Beta) & Pantau Pasar, Backup Google Drive & Versi Web.
 - FAQ (backup, widget pasar, gratis) dan catatan alur data di bagian Privasi disesuaikan: backup Google Drive bersifat opsional dan masuk ke akun Google pengguna.
-- Belum: screenshot `tips.jpg`/`learn.jpg` masih dari Kasbook; Release `Monetea-Setup.exe` v2.4.0 harus diunggah agar tombol download memberi versi yang sama; URL versi web belum dicantumkan di situs.
+- Belum: screenshot `tips.jpg`/`learn.jpg` masih dari Kasbook; Release `Monetea-Setup.exe` v2.5.0 sudah diunggah ke Monetea-Project/monetea-release (18 Des 2026); URL versi web belum dicantumkan di situs.
 
 ## Ringkasan
 - **Website sudah online:** https://kasbook.github.io/
