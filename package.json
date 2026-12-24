@@ -1,21 +1,41 @@
 {
   "name": "monetea-landing",
-  "type": "module",
-  "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "build": "vite build",
+    "check": "ultracite check",
+    "deploy": "bun run build && wrangler pages deploy --branch main",
+    "dev": "vite dev --port 3200",
+    "e2e": "bun e2e/landing.ts",
+    "fix": "ultracite fix",
+    "preview": "wrangler pages dev --port 3201",
+    "test": "bun test functions",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p functions",
+    "waitlist": "bun scripts/waitlist.ts"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.2.1",
-    "@fontsource/playfair-display": "^5.1.1",
-    "@fontsource/plus-jakarta-sans": "^5.1.0",
-    "@tailwindcss/vite": "^4.1.0",
-    "astro": "^5.5.0",
-    "lucide-astro": "^0.487.0",
-    "tailwindcss": "^4.1.0"
+    "@fontsource/playfair-display": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/react-router": "^1.172.1",
+    "@tanstack/react-start": "^1.170.3",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/bun": "^1.5.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "ultracite": "8.4.1",
+    "vite": "^8.4.5",
+    "wrangler": "^4.177.0"
   }
 }

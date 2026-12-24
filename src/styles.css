@@ -1,0 +1,276 @@
+@import "tailwindcss";
+@import "@fontsource/playfair-display/latin-600.css";
+@import "@fontsource/plus-jakarta-sans/latin-400.css";
+@import "@fontsource/plus-jakarta-sans/latin-600.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-judul: "Playfair Display", Georgia, serif;
+  --color-latar: var(--latar);
+  --color-tinta: var(--tinta);
+  --color-redup: var(--redup);
+  --color-garis: var(--garis);
+  --color-aksen: var(--aksen);
+  --color-naik: var(--naik);
+}
+
+:root {
+  --latar: #faf9f6;
+  --tinta: #18181b;
+  --redup: #52525b;
+  --garis: #dcd8ce;
+  --aksen: #b45309;
+  --naik: #047857;
+  --aui-font: var(--font-sans);
+  --aui-ink: var(--tinta);
+  --aui-muted: var(--redup);
+  --aui-placeholder: #6b6b73;
+  --aui-surface: #ffffff;
+  --aui-subtle: #efede7;
+  --aui-border: var(--garis);
+  --aui-border-strong: #8b877c;
+  --aui-primary: #f59e0b;
+  --aui-on-primary: #1c1400;
+  --aui-focus: #b45309;
+  --aui-danger: #b91c1c;
+  --aui-red: #b91c1c;
+  --aui-radius: 8px;
+  --aui-radius-lg: 12px;
+  color-scheme: light;
+}
+
+.dark {
+  --latar: #181818;
+  --tinta: #f4f4f5;
+  --redup: #b4b4bc;
+  --garis: #3a3a3e;
+  --aksen: #fbbf24;
+  --naik: #34d399;
+  --aui-placeholder: #9a9aa3;
+  --aui-surface: #242426;
+  --aui-subtle: #2d2d30;
+  --aui-border-strong: #85858d;
+  --aui-focus: #fbbf24;
+  --aui-danger: #fca5a5;
+  --aui-red: #fca5a5;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    color: var(--tinta);
+    background: var(--latar);
+  }
+
+  main:focus {
+    outline: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--aksen);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+@layer components {
+  .wadah {
+    width: 100%;
+    max-width: 72rem;
+    padding-inline: 1.25rem;
+    margin-inline: auto;
+  }
+
+  .bagian {
+    padding-block: 3.5rem;
+    border-top: 1px solid var(--garis);
+  }
+
+  .judul {
+    font-family: var(--font-judul);
+    font-weight: 600;
+    line-height: 1.15;
+  }
+
+  @supports (text-wrap: balance) {
+    .judul {
+      text-wrap: balance;
+    }
+  }
+
+  .gambar {
+    height: auto;
+    border: 1px solid var(--garis);
+    border-radius: 12px;
+    box-shadow: 0 20px 48px -20px rgb(0 0 0 / 45%);
+  }
+
+  .tautan {
+    color: var(--aksen);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .tautan-redup {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--redup);
+  }
+
+  .tautan-redup:hover {
+    color: var(--tinta);
+  }
+
+  /* Tautan yang tampil seperti Button affectUI, karena Button hanya untuk <button>. */
+  .tombol {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding-inline: 1rem;
+    font-weight: 600;
+    color: var(--tinta);
+    white-space: nowrap;
+    background: var(--aui-surface);
+    border: 1px solid var(--aui-border-strong);
+    border-radius: var(--aui-radius);
+  }
+
+  .tombol:hover {
+    background: var(--aui-subtle);
+  }
+
+  .tombol[data-jenis="utama"] {
+    color: var(--aui-on-primary);
+    background: var(--aui-primary);
+    border-color: var(--aui-primary);
+  }
+
+  .tombol[data-jenis="utama"]:hover {
+    background: #fbbf24;
+  }
+
+  .tombol[data-ukuran="besar"] {
+    min-height: 52px;
+    padding-inline: 1.5rem;
+  }
+
+  .tombol svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .lompat {
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 30;
+    padding: 0.75rem 1rem;
+    color: var(--aui-on-primary);
+    background: var(--aui-primary);
+    border-radius: 8px;
+    transform: translateY(-200%);
+  }
+
+  .lompat:focus {
+    transform: none;
+  }
+
+  .tanya summary {
+    padding-block: 1.125rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .tulisan > * + * {
+    margin-top: 1rem;
+  }
+
+  .tulisan h2 {
+    margin-top: 2.5rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+
+  .tulisan ul {
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+}
+
+/* affectUI clean dibuat ringkas. Di sini sasaran sentuh minimal 44 px dan teks minimal 16 px. */
+:root .ui-buttonc[data-size] {
+  --h: 44px;
+  --fs: 16px;
+}
+
+:root .ui-tfc[data-size] {
+  --h: 44px;
+  --fs: 16px;
+}
+
+/* Garis tepi yang cukup kontras supaya kolom dan tombol jelas bisa dipakai. */
+:root .ui-tfc__box,
+:root .ui-buttonc[data-variant="secondary"] {
+  box-shadow: 0 0 0 1px var(--aui-border-strong);
+}
+
+:root .ui-tfc__box:focus-within {
+  box-shadow: 0 0 0 2px var(--aui-focus);
+}
+
+:root .ui-tfc__label {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+:root .ui-tfc__message {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+:root .ui-segc[data-size] {
+  --ui-segc-h: 44px;
+  --ui-segc-fs: 16px;
+}
+
+:root .ui-icbc[data-size] {
+  width: 44px;
+  height: 44px;
+}
+
+:root .ui-icbc[data-size] svg {
+  width: 20px;
+  height: 20px;
+}
+
+:root .ui-crdc {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+:root .ui-crdc__title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+:root .ui-crdc__desc {
+  font-size: 16px;
+  line-height: 1.6;
+}

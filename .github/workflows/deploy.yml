@@ -1,12 +1,11 @@
-name: Deploy ke GitHub Pages
+name: Terbitkan pengalih alamat lama
 
-# Sekali saja: Settings → Pages → Build and deployment → Source = "GitHub Actions".
-# Situs berada di akar domain (nav memakai link /#fitur), jadi nama repo harus <org>.github.io
-# (mis. monetea-project.github.io) atau pakai domain sendiri.
-
+# monetea-project.github.io hanya mengarahkan pengunjung ke monetea.pages.dev.
+# Landing sendiri diterbitkan dengan `bun run deploy`.
 on:
   push:
-    branches: [main]
+    branches: [ main ]
+    paths: [ pengalih/**, .github/workflows/deploy.yml ]
   workflow_dispatch:
 
 permissions:
@@ -19,30 +18,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: withastro/action@v3
-        with:
-          node-version: 22
-        env:
-          # Opsional (Variables): SITE_URL bila pakai domain sendiri (mis. https://monetea.id). Kosong = bawaan di astro.config.mjs
-          SITE_URL: ${{ vars.SITE_URL }}
-          # Isi lewat Settings → Secrets and variables → Actions → tab Variables
-          PUBLIC_WAITLIST_URL: ${{ vars.PUBLIC_WAITLIST_URL }}
-          PUBLIC_WINDOWS_DOWNLOAD_URL: ${{ vars.PUBLIC_WINDOWS_DOWNLOAD_URL }}
-          PUBLIC_WEB_APP_URL: ${{ vars.PUBLIC_WEB_APP_URL }}
-          PUBLIC_UMAMI_SCRIPT_URL: ${{ vars.PUBLIC_UMAMI_SCRIPT_URL }}
-          PUBLIC_UMAMI_WEBSITE_ID: ${{ vars.PUBLIC_UMAMI_WEBSITE_ID }}
-          PUBLIC_CF_BEACON_TOKEN: ${{ vars.PUBLIC_CF_BEACON_TOKEN }}
-
-  deploy:
-    needs: build
+  terbitkan:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: pengalih
       - id: deployment
         uses: actions/deploy-pages@v4

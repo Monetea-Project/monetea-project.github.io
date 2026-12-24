@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "extends": [
+    "ultracite/biome/core",
+    "ultracite/biome/react",
+    "ultracite/biome/tanstack"
+  ],
+  "files": {
+    // Kode affectUI dan berkas buatan alat dibiarkan seperti aslinya.
+    "includes": ["!src/components/ui", "!src/routeTree.gen.ts", "!dist"]
+  }
+}

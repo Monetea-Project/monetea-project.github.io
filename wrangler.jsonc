@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "monetea",
+  "compatibility_date": "2026-12-01",
+  "pages_build_output_dir": "./dist/client",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "monetea-waitlist",
+      "database_id": "21511c64-cf8d-4248-9fce-5facea6ce2b1"
+    }
+  ]
+}
