@@ -101,7 +101,7 @@ export const FITUR = [
   },
   {
     Ikon: ChartNoAxesColumn,
-    isi: "Panduan, glosarium istilah, dan tutorial singkat. Tersedia dalam 5 bahasa.",
+    isi: "Panduan, glosarium istilah, dan tutorial singkat. Dalam bahasa Indonesia dan Inggris.",
     judul: "Belajar dari nol",
   },
 ];
