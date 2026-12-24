@@ -39,6 +39,11 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { content: "width=device-width, initial-scale=1", name: "viewport" },
       { content: "#181818", name: "theme-color" },
+      // Bukti kepemilikan di Google Search Console, syarat nama & logo tampil di layar login Google. Jangan dihapus.
+      {
+        content: "Ux-1F8Rm6SNGjQ-dWABm-Nd8K7WpP0fN9MFor1WsTeU",
+        name: "google-site-verification",
+      },
     ],
     scripts: [{ children: PASANG_TEMA }],
   }),
