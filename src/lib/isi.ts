@@ -149,6 +149,11 @@ export const TANYA_JAWAB = [
   },
   {
     jawab:
+      "Hanya kalau kamu menghubungkan Google Drive. Di versi web, izinnya dipakai untuk menyimpan salinan vault di folder Monetea dan menampilkan akun yang terhubung. Monetea tidak bisa membuka berkas lain di Drive-mu.",
+    tanya: "Kenapa Monetea meminta login Google?",
+  },
+  {
+    jawab:
       "Installer kami belum memakai sertifikat berbayar, jadi Windows belum mengenalinya. Klik Info selengkapnya, lalu Tetap jalankan.",
     tanya: "Kenapa Windows menampilkan peringatan saat memasang?",
   },

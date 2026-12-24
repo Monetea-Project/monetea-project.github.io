@@ -25,6 +25,54 @@ const KebijakanPrivasi = () => (
         </li>
       </ul>
 
+      <h2 id="google">Data akun Google</h2>
+      <p>
+        Menghubungkan akun Google bersifat opsional dan hanya dipakai untuk
+        backup dan sinkronisasi. Di versi web, Monetea meminta izin untuk:
+      </p>
+      <ul>
+        <li>
+          <strong>Berkas Google Drive yang dipakai dengan Monetea.</strong>{" "}
+          Aplikasi membuat, membaca, memperbarui, dan menghapus salinan vault di
+          folder Monetea. Aplikasi tidak bisa membuka berkas lain di Drive-mu.
+        </li>
+        <li>
+          <strong>Alamat email, nama, dan foto profil.</strong> Dipakai untuk
+          menampilkan akun mana yang sedang terhubung.
+        </li>
+      </ul>
+      <p>
+        Data itu berpindah langsung antara perangkatmu dan Google, tanpa
+        melewati server kami. Email, nama, dan foto profil disimpan di
+        perangkatmu, sedangkan izin masuk sementara hilang saat tab ditutup.
+        Kami tidak menerima, menjual, atau membagikan data Google-mu, dan tidak
+        memakainya untuk iklan atau melatih AI.
+      </p>
+      <p>
+        Untuk berhenti, putuskan akun di menu Google Drive dalam aplikasi atau
+        cabut izinnya di{" "}
+        <a className="tautan" href="https://myaccount.google.com/connections">
+          pengaturan akun Google
+        </a>
+        . Salinan yang sudah ada di Drive tetap milikmu dan bisa kamu hapus
+        sendiri.
+      </p>
+      <p>
+        Versi Windows memakai Client ID Google yang kamu isi sendiri. Versi ini
+        juga meminta izin membaca Drive, untuk mengambil berkas usulan perubahan
+        yang tidak dibuat oleh Monetea.
+      </p>
+      <p>
+        Penggunaan data dari Google API oleh Monetea mengikuti{" "}
+        <a
+          className="tautan"
+          href="https://developers.google.com/terms/api-services-user-data-policy"
+        >
+          Kebijakan Data Pengguna Layanan Google API
+        </a>
+        , termasuk ketentuan Penggunaan Terbatas (Limited Use).
+      </p>
+
       <h2>Email di daftar tunggu Android</h2>
       <p>
         Kalau kamu mendaftar, kami menyimpan alamat email dan tanggal daftarnya
