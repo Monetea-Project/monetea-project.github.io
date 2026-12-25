@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://monetea.pages.dev/sitemap.xml
+Sitemap: https://bdc-monetea-landing.ayubigroup.asia/sitemap.xml

@@ -1,7 +1,7 @@
 /**
  * Tes E2E Landing dengan agent-browser, di ukuran komputer dan HP.
  * Lokal: `bun run build`, `bun run preview`, lalu `bun run e2e`.
- * Situs asli: `ALAMAT=https://monetea.pages.dev bun run e2e` (Waitlist hanya diuji sampai penolakan email salah).
+ * Situs asli: `ALAMAT=https://bdc-monetea-landing.ayubigroup.asia bun run e2e` (Waitlist hanya diuji sampai penolakan email salah).
  */
 
 import { deepStrictEqual, match, ok, strictEqual } from "node:assert/strict";

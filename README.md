@@ -1,6 +1,6 @@
 # Landing Monetea
 
-Halaman perkenalan Monetea di https://monetea.pages.dev. Aplikasinya ada di repo
+Halaman perkenalan Monetea di https://bdc-monetea-landing.ayubigroup.asia. Aplikasinya ada di repo
 [monetea-web-app](https://github.com/Monetea-Project/monetea-web-app).
 
 TanStack Start (halaman statis), affectUI, Tailwind, Bun, dan Ultracite. Kode server hanya dua fungsi Cloudflare:
@@ -25,4 +25,5 @@ TanStack Start (halaman statis), affectUI, Tailwind, Bun, dan Ultracite. Kode se
 
 - Rilis aplikasi baru tidak perlu mengubah situs ini. `/unduh` membaca `latest.yml` dari rilis terbaru.
 - `pengalih/` diterbitkan ke GitHub Pages supaya alamat lama, monetea-project.github.io, tetap mengantar ke sini.
-- Versi web tetap di GitHub Pages dan jangan dipindah: vault pengguna di HP terikat ke alamat itu.
+- Alamat lama (monetea.pages.dev dan bdc-monetea.ayubigroup.asia) hanya memberi tahu alamat baru, lihat `functions/_middleware.ts`.
+- Versi web pindah ke https://bdc-monetea-app.ayubigroup.asia/. Alamat GitHub Pages-nya jangan dimatikan: vault lama pengguna masih di sana.
