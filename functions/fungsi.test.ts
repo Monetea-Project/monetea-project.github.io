@@ -43,8 +43,12 @@ const minta = async (alamat: string) => {
 test("alamat lama memberi tahu alamat baru, alamat baru dan unduhan tidak", async () => {
   const lama = await (await minta("https://monetea.pages.dev/kredit")).text();
   expect(lama).toContain("Halaman sudah dipindahkan ke");
-  expect(lama).toContain(
-    'href="https://bdc-monetea-landing.ayubigroup.asia/kredit"'
+  expect(lama).toContain('href="https://monetea.ayubigroup.asia/kredit"');
+  const lamaKedua = await minta(
+    "https://bdc-monetea-landing.ayubigroup.asia/kredit"
+  );
+  expect(await lamaKedua.text()).toContain(
+    'href="https://monetea.ayubigroup.asia/kredit"'
   );
   const jahat = await minta('https://monetea.pages.dev//jahat.com/"><b>');
   expect(await jahat.text()).not.toContain('"><b>');
@@ -52,7 +56,7 @@ test("alamat lama memberi tahu alamat baru, alamat baru dan unduhan tidak", asyn
     [
       "https://monetea.pages.dev/unduh",
       "https://monetea.pages.dev/logo.svg",
-      "https://bdc-monetea-landing.ayubigroup.asia/kredit",
+      "https://monetea.ayubigroup.asia/kredit",
     ].map(async (alamat) => (await minta(alamat)).text())
   );
   expect(tetap).toEqual(["situs", "situs", "situs"]);

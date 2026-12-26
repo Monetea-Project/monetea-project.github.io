@@ -4,6 +4,7 @@ import { ALAMAT_SITUS } from "../src/lib/situs";
 const ALAMAT_LAMA = new Set([
   "monetea.pages.dev",
   "bdc-monetea.ayubigroup.asia",
+  "bdc-monetea-landing.ayubigroup.asia",
 ]);
 
 /** Yang tetap dijawab di alamat lama: unduhan, Waitlist, dan berkas (gambar, robots.txt, bukti Google). */

@@ -1,6 +1,6 @@
 name: Terbitkan pengalih alamat lama
 
-# monetea-project.github.io hanya mengarahkan pengunjung ke bdc-monetea-landing.ayubigroup.asia.
+# monetea-project.github.io hanya mengarahkan pengunjung ke monetea.ayubigroup.asia.
 # Landing sendiri diterbitkan dengan `bun run deploy`.
 on:
   push:
